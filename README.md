@@ -281,4 +281,13 @@ Australia has the most recorded returned units in this dataset. Python and Postg
 Product counts are per territory; a product may be returned in more than one territory, so those counts should not be added together. Returns are not linked to individual sales orders or customers.
 
 </details>
+## Python Analysis
 
+[Open the AdventureWorks Python notebook](notebooks/adventureworks_analysis.ipynb)
+
+The notebook covers data validation, sales analysis, customer analysis
+and returns analysis.
+
+Raw data is excluded. To run locally, place the authorized datasets
+in the expected data folders and set the working directory to
+`notebooks/`.
